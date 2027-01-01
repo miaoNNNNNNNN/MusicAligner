@@ -48,6 +48,10 @@ models/
 
 `src/music_aligner/paths.py` 在开发时读取仓库根的 `models/` 与 `resources/`，冻结后读取 PyInstaller 的 `_MEIPASS`。可通过环境变量 `MUSIC_ALIGNER_MODELS_DIR` 或 `MUSIC_ALIGNER_BUNDLE` 覆盖。模型来源与许可状态见 `THIRD_PARTY_NOTICES.md` 和 `models/README.md`。
 
+## 第三方许可证维护
+
+`THIRD_PARTY_LICENSES/` 收录 `requirements.lock.txt` / `requirements.lock.all.txt` 中全部发行包的许可正文、Qt/PySide6 的 LGPL/GPL/商业许可参考、OCR 模型上游许可、CPython 运行时与 NSIS 许可。升级依赖或打包工具后，请同步更新该目录与 `manifest.json`，并核对 `THIRD_PARTY_NOTICES.md`、模型许可状态与 Release 的 `MusicAligner-0.3.0-third-party-licenses.zip` 附件。说明见 `THIRD_PARTY_LICENSES/README.md`。
+
 ## 自检与测试
 
 ```powershell

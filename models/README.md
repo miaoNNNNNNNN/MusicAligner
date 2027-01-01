@@ -19,3 +19,5 @@
 - `rec_en`：`VrajVyas11/Multilingual_PureJS_Based_OCR`（仓库声明 ISC）中的 PaddleOCR PP-OCRv4 英文识别 ONNX。
 
 完整信息与上游链接见仓库根目录 `THIRD_PARTY_NOTICES.md`。
+
+许可正文（PaddleOCR、RapidOCR 的 Apache-2.0，英文镜像的 ISC，以及 `rec_ja` 来源说明）见 `THIRD_PARTY_LICENSES/models/`；每个模型的字节数与 SHA-256 见 `models/manifest.json`。

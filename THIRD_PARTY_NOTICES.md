@@ -3,6 +3,16 @@
 MusicAligner 0.3.0 的**项目源代码**采用 [MIT License](LICENSE)，Copyright (c) 2027 @miaoNNNNNNNN。
 本文件汇总项目使用或分发的第三方软件、模型和素材来源，供合规审查与再分发参考；它不是法律意见，具体以各上游项目的许可证正文为准。
 
+## 许可证正文汇编
+
+完整许可证正文已随仓库收录在 **[THIRD_PARTY_LICENSES/](THIRD_PARTY_LICENSES/README.md)**，并在 Release 中提供 `MusicAligner-0.3.0-third-party-licenses.zip`：
+
+- [THIRD_PARTY_LICENSES/README.md](THIRD_PARTY_LICENSES/README.md)：总览、Qt/PySide6 许可路径说明、46 个发行包与许可文本的对应表及文本来源；
+- [THIRD_PARTY_LICENSES/packages/](THIRD_PARTY_LICENSES/packages/)：`requirements.lock.txt` 的 42 个发行包，以及 `requirements.lock.all.txt` 额外包含的 `pip`、`setuptools`、`wheel`、`uv`，共 **46 个发行包**的许可正文（含嵌套的捆绑组件许可）；
+- [THIRD_PARTY_LICENSES/models/](THIRD_PARTY_LICENSES/models/)：PaddleOCR、RapidOCR、Multilingual_PureJS_Based_OCR 的上游许可；
+- [THIRD_PARTY_LICENSES/runtime/](THIRD_PARTY_LICENSES/runtime/) 与 [THIRD_PARTY_LICENSES/tools/](THIRD_PARTY_LICENSES/tools/)：CPython 3.12.10 运行时、NSIS 3.13 安装器工具许可；
+- [THIRD_PARTY_LICENSES/manifest.json](THIRD_PARTY_LICENSES/manifest.json)：机器可读清单（包名、版本、许可证、上游、目录、文件）。
+
 ## 1. 运行时 Python 依赖
 
 版本锁定见 `requirements.lock.txt` / `requirements.lock.all.txt`，顶层依赖见 `requirements.in` 与 `pyproject.toml`。
@@ -32,7 +42,9 @@ MusicAligner 0.3.0 的**项目源代码**采用 [MIT License](LICENSE)，Copyrig
 | PyWavelets | 1.10.0 | MIT AND BSD-3-Clause | https://github.com/PyWavelets/pywt |
 | typing_extensions | 4.16.0 | PSF-2.0 | https://github.com/python/typing_extensions |
 
-> **PySide6 / Qt 注意**：发布 PyInstaller 安装包或便携版等二进制产物时，Qt for Python 的 LGPLv3 路径要求保留版权与许可声明、允许用户以修改后的 Qt 库重新链接等。请在正式公开分发前核对上游许可证并随发行物提供相应声明/LGPL 文本。仓库源码本身不包含 Qt 源码。
+完整的 46 个发行包（包括表中未单列的 `altgraph`、`annotated-types`、`iniconfig`、`pefile`、`pluggy`、`Pygments`、`pip`、`setuptools`、`wheel`、`typing-inspection`、`pyinstaller-hooks-contrib` 等传递/构建依赖）的版本、许可摘要、上游链接与许可文本目录，见 [THIRD_PARTY_LICENSES/README.md](THIRD_PARTY_LICENSES/README.md) 的“发行包许可一览”。
+
+> **PySide6 / Qt 注意**：发布 PyInstaller 安装包或便携版等二进制产物时，Qt for Python 的 LGPLv3 路径要求保留版权与许可声明、允许用户以修改后的 Qt 库重新链接等。PySide6/shiboken6 六个发行包的目录中已收录 `LGPL-3.0-only.txt`、`GPL-2.0-only.txt`、`GPL-3.0-only.txt` 全文、wheel 自带的 `LicenseRef-Qt-Commercial.txt`（商业许可参考）与 `Qt-LICENSE-NOTICE.md`（见 [THIRD_PARTY_LICENSES/packages/](THIRD_PARTY_LICENSES/packages/)）。0.3.0 产物未修改 Qt 库，并保留独立 Qt DLL（`_internal/PySide6/`）。**仍需复核**：PySide6 wheel 未随附 Qt 库内部第三方组件的完整声明，正式商用/严格再分发前请按实际用到的 Qt 模块，从 Qt 源码各模块的 `LICENSES/` 目录补齐对应声明并核对 LGPLv3 义务。仓库源码本身不包含 Qt 源码。
 
 ### 开发 / 测试 / 打包工具（不链接进应用运行时逻辑）
 
@@ -63,6 +75,8 @@ MusicAligner 0.3.0 的**项目源代码**采用 [MIT License](LICENSE)，Copyrig
 - 日文 ONNX：https://github.com/jahu00/PaddleOCR-JP-ONNX （下载时未声明 License）
 - 英文 ONNX 镜像：https://github.com/VrajVyas11/Multilingual_PureJS_Based_OCR （ISC）
 
+上述上游项目的许可正文已随仓库收录于 [THIRD_PARTY_LICENSES/models/](THIRD_PARTY_LICENSES/models/)：`PaddleOCR-LICENSE.txt`（Apache-2.0）、`RapidOCR-LICENSE.txt`（Apache-2.0，含 RapidOCR Authors 版权行）、`Multilingual_PureJS_Based_OCR-LICENSE.txt`（ISC）。其中 `rec_ja` 的转换仓库许可仍未声明，附上 PaddleOCR 的 Apache-2.0 仅为上游来源参考，**不表示转换仓库或 ONNX 文件已由该许可授权**。
+
 ## 3. 图标与截图示例
 
 | 资源 | 来源 / 权属 | 说明 |
@@ -77,3 +91,4 @@ MusicAligner 0.3.0 的**项目源代码**采用 [MIT License](LICENSE)，Copyrig
 
 - 本项目与 酷狗音乐等第三方播放器/平台无关联，也未获得其背书；示例截图仅用于说明兼容的列表样式。
 - 若你修改或再分发本项目，请保留 [LICENSE](LICENSE) 与本声明，并遵守上述第三方许可证；尤其注意 LGPLv3（PySide6）、模型转换仓库许可状态与示例截图版权。
+- 第三方许可证正文汇编见 [THIRD_PARTY_LICENSES/](THIRD_PARTY_LICENSES/README.md)，与本声明配套使用；两者不一致时以许可证正文为准。

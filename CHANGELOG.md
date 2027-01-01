@@ -6,6 +6,7 @@
 - 操作说明弹窗新增【软件简介】标签页：介绍已支持功能、完全本地运行/不联网说明、MIT License 与作者 @miaoNNNNNNNN。
 - 二次确认界面增加醒目的黄色警示横幅：“执行后不提供回滚 / 撤销！”。
 - 项目采用 **MIT License**；新增 `LICENSE`、作者与版权元数据。
+- 新增 `THIRD_PARTY_LICENSES/` 许可证正文汇编：46 个 Python 发行包（`requirements.lock.txt` 与 `requirements.lock.all.txt`）、PySide6/Qt 的 LGPL-3.0 / GPL-2.0 / GPL-3.0 全文与商业许可参考、PaddleOCR / RapidOCR / ISC 模型上游许可、CPython 3.12.10 运行时与 NSIS 3.13 工具许可，并附 `manifest.json` 机器可读清单；Release 同步提供 `MusicAligner-0.3.0-third-party-licenses.zip`。
 - 使用上传的 900×900 图标生成多尺寸 `icon.ico`（16–256），用于 Qt 窗口图标、PyInstaller EXE 图标与 NSIS 安装/卸载图标；EXE 与安装包均含版本信息 `0.3.0`。
 - 主窗口标题严格为 `MusicAligner0.3.0`。
 - NSIS 安装器安装独立快捷方式图标 `MusicAligner.ico`，并调用 `SHChangeNotify` 刷新 Explorer 图标缓存，解决覆盖安装后桌面快捷方式仍显示旧默认图标的问题。

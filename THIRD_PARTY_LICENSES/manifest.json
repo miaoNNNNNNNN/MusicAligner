@@ -1,0 +1,569 @@
+{
+  "description": "Third-party license texts bundled for MusicAligner 0.3.0 dependency set (requirements.lock.txt and requirements.lock.all.txt, Windows x64, Python 3.12.10).",
+  "license_text_sources": {
+    "LGPL-3.0-only.txt": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/LGPL-3.0-only.txt",
+    "GPL-2.0-only.txt": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/GPL-2.0-only.txt",
+    "GPL-3.0-only.txt": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/GPL-3.0-only.txt",
+    "RapidOCR-LICENSE.txt": "https://github.com/RapidAI/RapidOCR/blob/main/LICENSE",
+    "PaddleOCR-LICENSE.txt": "https://github.com/PaddlePaddle/PaddleOCR/blob/main/LICENSE",
+    "Multilingual_PureJS_Based_OCR-LICENSE.txt": "https://github.com/VrajVyas11/Multilingual_PureJS_Based_OCR/blob/main/LICENSE"
+  },
+  "packages": [
+    {
+      "name": "altgraph",
+      "version": "0.17.5",
+      "license": "MIT",
+      "upstream": "https://github.com/ronaldoussoren/altgraph",
+      "directory": "packages/altgraph-0.17.5",
+      "files": [
+        "packages/altgraph-0.17.5/LICENSE"
+      ]
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.9.0",
+      "license": "MIT",
+      "upstream": "https://github.com/annotated-types/annotated-types",
+      "directory": "packages/annotated-types-0.9.0",
+      "files": [
+        "packages/annotated-types-0.9.0/LICENSE"
+      ]
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "license": "BSD-3-Clause",
+      "upstream": "https://github.com/tartley/colorama",
+      "directory": "packages/colorama-0.4.6",
+      "files": [
+        "packages/colorama-0.4.6/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "flatbuffers",
+      "version": "26.12.11",
+      "license": "Apache-2.0",
+      "upstream": "https://github.com/google/flatbuffers",
+      "directory": "packages/flatbuffers-26.12.11",
+      "files": [
+        "packages/flatbuffers-26.12.11/LICENSE"
+      ]
+    },
+    {
+      "name": "ImageHash",
+      "version": "5.0.3",
+      "license": "BSD-2-Clause",
+      "upstream": "https://github.com/JohannesBuchner/imagehash",
+      "directory": "packages/ImageHash-5.0.3",
+      "files": [
+        "packages/ImageHash-5.0.3/LICENSE"
+      ]
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "license": "MIT",
+      "upstream": "https://github.com/pytest-dev/iniconfig",
+      "directory": "packages/iniconfig-2.3.1",
+      "files": [
+        "packages/iniconfig-2.3.1/LICENSE"
+      ]
+    },
+    {
+      "name": "Nuitka",
+      "version": "4.5.1",
+      "license": "AGPL-3.0-or-later (or commercial license)",
+      "upstream": "https://github.com/Nuitka/Nuitka",
+      "directory": "packages/Nuitka-4.5.1",
+      "files": [
+        "packages/Nuitka-4.5.1/LICENSE-RUNTIME.txt",
+        "packages/Nuitka-4.5.1/LICENSE.txt",
+        "packages/Nuitka-4.5.1/NOTICE.txt"
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.6.0",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0",
+      "upstream": "https://numpy.org",
+      "directory": "packages/numpy-2.6.0",
+      "files": [
+        "packages/numpy-2.6.0/LICENSE.txt",
+        "packages/numpy-2.6.0/numpy/_core/src/common/pythoncapi-compat/COPYING",
+        "packages/numpy-2.6.0/numpy/_core/src/highway/LICENSE",
+        "packages/numpy-2.6.0/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+        "packages/numpy-2.6.0/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+        "packages/numpy-2.6.0/numpy/_core/src/umath/svml/LICENSE",
+        "packages/numpy-2.6.0/numpy/fft/pocketfft/LICENSE.md",
+        "packages/numpy-2.6.0/numpy/linalg/lapack_lite/LICENSE.txt",
+        "packages/numpy-2.6.0/numpy/ma/LICENSE",
+        "packages/numpy-2.6.0/numpy/random/LICENSE.md",
+        "packages/numpy-2.6.0/numpy/random/src/distributions/LICENSE.md",
+        "packages/numpy-2.6.0/numpy/random/src/mt19937/LICENSE.md",
+        "packages/numpy-2.6.0/numpy/random/src/pcg64/LICENSE.md",
+        "packages/numpy-2.6.0/numpy/random/src/philox/LICENSE.md",
+        "packages/numpy-2.6.0/numpy/random/src/sfc64/LICENSE.md",
+        "packages/numpy-2.6.0/numpy/random/src/splitmix64/LICENSE.md"
+      ]
+    },
+    {
+      "name": "onnxruntime",
+      "version": "1.32.0",
+      "license": "MIT",
+      "upstream": "https://github.com/microsoft/onnxruntime",
+      "directory": "packages/onnxruntime-1.32.0",
+      "files": [
+        "packages/onnxruntime-1.32.0/LICENSE",
+        "packages/onnxruntime-1.32.0/ThirdPartyNotices.txt"
+      ]
+    },
+    {
+      "name": "opencv-python",
+      "version": "5.1.0.95",
+      "license": "Apache-2.0",
+      "upstream": "https://github.com/opencv/opencv-python",
+      "directory": "packages/opencv-python-5.1.0.95",
+      "files": [
+        "packages/opencv-python-5.1.0.95/LICENSE-3RD-PARTY.txt",
+        "packages/opencv-python-5.1.0.95/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "license": "Apache-2.0 OR BSD-2-Clause",
+      "upstream": "https://github.com/pypa/packaging",
+      "directory": "packages/packaging-26.4",
+      "files": [
+        "packages/packaging-26.4/LICENSE",
+        "packages/packaging-26.4/LICENSE.APACHE",
+        "packages/packaging-26.4/LICENSE.BSD"
+      ]
+    },
+    {
+      "name": "pefile",
+      "version": "2024.8.26",
+      "license": "MIT",
+      "upstream": "https://github.com/erocarrera/pefile",
+      "directory": "packages/pefile-2024.8.26",
+      "files": [
+        "packages/pefile-2024.8.26/LICENSE"
+      ]
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "license": "MIT-CMU",
+      "upstream": "https://python-pillow.org",
+      "directory": "packages/pillow-13.0.0",
+      "files": [
+        "packages/pillow-13.0.0/LICENSE"
+      ]
+    },
+    {
+      "name": "pip",
+      "version": "26.3.1",
+      "license": "MIT (bundled vendored libraries have their own licenses, included)",
+      "upstream": "https://pip.pypa.io/",
+      "directory": "packages/pip-26.3.1",
+      "files": [
+        "packages/pip-26.3.1/AUTHORS.txt",
+        "packages/pip-26.3.1/LICENSE.txt",
+        "packages/pip-26.3.1/src/pip/_vendor/cachecontrol/LICENSE.txt",
+        "packages/pip-26.3.1/src/pip/_vendor/certifi/LICENSE",
+        "packages/pip-26.3.1/src/pip/_vendor/distlib/LICENSE.txt",
+        "packages/pip-26.3.1/src/pip/_vendor/distro/LICENSE",
+        "packages/pip-26.3.1/src/pip/_vendor/idna/LICENSE.md",
+        "packages/pip-26.3.1/src/pip/_vendor/msgpack/COPYING",
+        "packages/pip-26.3.1/src/pip/_vendor/packaging/LICENSE",
+        "packages/pip-26.3.1/src/pip/_vendor/packaging/LICENSE.APACHE",
+        "packages/pip-26.3.1/src/pip/_vendor/packaging/LICENSE.BSD",
+        "packages/pip-26.3.1/src/pip/_vendor/pkg_resources/LICENSE",
+        "packages/pip-26.3.1/src/pip/_vendor/platformdirs/LICENSE",
+        "packages/pip-26.3.1/src/pip/_vendor/pygments/LICENSE",
+        "packages/pip-26.3.1/src/pip/_vendor/pyproject_hooks/LICENSE",
+        "packages/pip-26.3.1/src/pip/_vendor/requests/LICENSE",
+        "packages/pip-26.3.1/src/pip/_vendor/resolvelib/LICENSE",
+        "packages/pip-26.3.1/src/pip/_vendor/rich/LICENSE",
+        "packages/pip-26.3.1/src/pip/_vendor/tomli/LICENSE",
+        "packages/pip-26.3.1/src/pip/_vendor/tomli_w/LICENSE",
+        "packages/pip-26.3.1/src/pip/_vendor/truststore/LICENSE",
+        "packages/pip-26.3.1/src/pip/_vendor/urllib3/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0",
+      "license": "MIT",
+      "upstream": "https://github.com/pytest-dev/pluggy",
+      "directory": "packages/pluggy-1.7.0",
+      "files": [
+        "packages/pluggy-1.7.0/LICENSE"
+      ]
+    },
+    {
+      "name": "protobuf",
+      "version": "7.37.1",
+      "license": "BSD-3-Clause",
+      "upstream": "https://github.com/protocolbuffers/protobuf",
+      "directory": "packages/protobuf-7.37.1",
+      "files": [
+        "packages/protobuf-7.37.1/LICENSE"
+      ]
+    },
+    {
+      "name": "pyclipper",
+      "version": "1.4.0",
+      "license": "MIT",
+      "upstream": "https://github.com/fonttools/pyclipper",
+      "directory": "packages/pyclipper-1.4.0",
+      "files": [
+        "packages/pyclipper-1.4.0/LICENSE"
+      ]
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "license": "MIT",
+      "upstream": "https://github.com/pydantic/pydantic",
+      "directory": "packages/pydantic-2.14.4",
+      "files": [
+        "packages/pydantic-2.14.4/LICENSE"
+      ]
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "license": "MIT",
+      "upstream": "https://github.com/pydantic/pydantic-core",
+      "directory": "packages/pydantic_core-2.50.5",
+      "files": [
+        "packages/pydantic_core-2.50.5/LICENSE"
+      ]
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.1",
+      "license": "BSD-2-Clause (see bundled LICENSE for component notes)",
+      "upstream": "https://pygments.org",
+      "directory": "packages/Pygments-2.21.1",
+      "files": [
+        "packages/Pygments-2.21.1/AUTHORS",
+        "packages/Pygments-2.21.1/LICENSE"
+      ]
+    },
+    {
+      "name": "pyinstaller",
+      "version": "6.22.3",
+      "license": "GPL-2.0-or-later WITH PyInstaller bootloader exception",
+      "upstream": "https://pyinstaller.org",
+      "directory": "packages/pyinstaller-6.22.3",
+      "files": [
+        "packages/pyinstaller-6.22.3/COPYING.txt"
+      ]
+    },
+    {
+      "name": "pyinstaller-hooks-contrib",
+      "version": "2026.11",
+      "license": "see bundled LICENSE (mixed community licenses)",
+      "upstream": "https://github.com/pyinstaller/pyinstaller-hooks-contrib",
+      "directory": "packages/pyinstaller-hooks-contrib-2026.11",
+      "files": [
+        "packages/pyinstaller-hooks-contrib-2026.11/LICENSE"
+      ]
+    },
+    {
+      "name": "PySide6",
+      "version": "6.12.1",
+      "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+      "upstream": "https://pyside.org",
+      "directory": "packages/PySide6-6.12.1",
+      "files": [
+        "packages/PySide6-6.12.1/GPL-2.0-only.txt",
+        "packages/PySide6-6.12.1/GPL-3.0-only.txt",
+        "packages/PySide6-6.12.1/LGPL-3.0-only.txt",
+        "packages/PySide6-6.12.1/LicenseRef-Qt-Commercial.txt",
+        "packages/PySide6-6.12.1/Qt-LICENSE-NOTICE.md"
+      ]
+    },
+    {
+      "name": "PySide6_Addons",
+      "version": "6.12.1",
+      "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+      "upstream": "https://pyside.org",
+      "directory": "packages/PySide6_Addons-6.12.1",
+      "files": [
+        "packages/PySide6_Addons-6.12.1/GPL-2.0-only.txt",
+        "packages/PySide6_Addons-6.12.1/GPL-3.0-only.txt",
+        "packages/PySide6_Addons-6.12.1/LGPL-3.0-only.txt",
+        "packages/PySide6_Addons-6.12.1/LicenseRef-Qt-Commercial.txt",
+        "packages/PySide6_Addons-6.12.1/Qt-LICENSE-NOTICE.md"
+      ]
+    },
+    {
+      "name": "PySide6_Essentials",
+      "version": "6.12.1",
+      "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+      "upstream": "https://pyside.org",
+      "directory": "packages/PySide6_Essentials-6.12.1",
+      "files": [
+        "packages/PySide6_Essentials-6.12.1/GPL-2.0-only.txt",
+        "packages/PySide6_Essentials-6.12.1/GPL-3.0-only.txt",
+        "packages/PySide6_Essentials-6.12.1/LGPL-3.0-only.txt",
+        "packages/PySide6_Essentials-6.12.1/LicenseRef-Qt-Commercial.txt",
+        "packages/PySide6_Essentials-6.12.1/Qt-LICENSE-NOTICE.md"
+      ]
+    },
+    {
+      "name": "PySide6_Pdf",
+      "version": "6.12.1.140",
+      "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+      "upstream": "https://pyside.org",
+      "directory": "packages/PySide6_Pdf-6.12.1.140",
+      "files": [
+        "packages/PySide6_Pdf-6.12.1.140/GPL-2.0-only.txt",
+        "packages/PySide6_Pdf-6.12.1.140/GPL-3.0-only.txt",
+        "packages/PySide6_Pdf-6.12.1.140/LGPL-3.0-only.txt",
+        "packages/PySide6_Pdf-6.12.1.140/LicenseRef-Qt-Commercial.txt",
+        "packages/PySide6_Pdf-6.12.1.140/Qt-LICENSE-NOTICE.md"
+      ]
+    },
+    {
+      "name": "PySide6_WebEngine",
+      "version": "6.12.1.140",
+      "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+      "upstream": "https://pyside.org",
+      "directory": "packages/PySide6_WebEngine-6.12.1.140",
+      "files": [
+        "packages/PySide6_WebEngine-6.12.1.140/GPL-2.0-only.txt",
+        "packages/PySide6_WebEngine-6.12.1.140/GPL-3.0-only.txt",
+        "packages/PySide6_WebEngine-6.12.1.140/LGPL-3.0-only.txt",
+        "packages/PySide6_WebEngine-6.12.1.140/LicenseRef-Qt-Commercial.txt",
+        "packages/PySide6_WebEngine-6.12.1.140/Qt-LICENSE-NOTICE.md"
+      ]
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0",
+      "license": "MIT",
+      "upstream": "https://docs.pytest.org/en/latest/",
+      "directory": "packages/pytest-9.2.0",
+      "files": [
+        "packages/pytest-9.2.0/LICENSE"
+      ]
+    },
+    {
+      "name": "pytest-qt",
+      "version": "4.5.0",
+      "license": "MIT",
+      "upstream": "https://github.com/pytest-dev/pytest-qt",
+      "directory": "packages/pytest-qt-4.5.0",
+      "files": [
+        "packages/pytest-qt-4.5.0/LICENSE"
+      ]
+    },
+    {
+      "name": "PyWavelets",
+      "version": "1.10.0",
+      "license": "MIT AND BSD-3-Clause",
+      "upstream": "https://github.com/PyWavelets/pywt",
+      "directory": "packages/PyWavelets-1.10.0",
+      "files": [
+        "packages/PyWavelets-1.10.0/LICENSE",
+        "packages/PyWavelets-1.10.0/licenses_bundled/LICENSE_numpy.txt",
+        "packages/PyWavelets-1.10.0/licenses_bundled/LICENSE_scipy.txt"
+      ]
+    },
+    {
+      "name": "pywin32-ctypes",
+      "version": "0.2.3",
+      "license": "BSD-3-Clause",
+      "upstream": "https://github.com/enthought/pywin32-ctypes",
+      "directory": "packages/pywin32-ctypes-0.2.3",
+      "files": [
+        "packages/pywin32-ctypes-0.2.3/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.5",
+      "license": "MIT",
+      "upstream": "https://pyyaml.org",
+      "directory": "packages/PyYAML-6.0.5",
+      "files": [
+        "packages/PyYAML-6.0.5/LICENSE"
+      ]
+    },
+    {
+      "name": "RapidFuzz",
+      "version": "4.0.1",
+      "license": "MIT",
+      "upstream": "https://github.com/rapidfuzz/RapidFuzz",
+      "directory": "packages/RapidFuzz-4.0.1",
+      "files": [
+        "packages/RapidFuzz-4.0.1/LICENSE"
+      ]
+    },
+    {
+      "name": "rapidocr-onnxruntime",
+      "version": "1.4.4",
+      "license": "Apache-2.0",
+      "upstream": "https://github.com/RapidAI/RapidOCR",
+      "directory": "packages/rapidocr-onnxruntime-1.4.4",
+      "files": [
+        "packages/rapidocr-onnxruntime-1.4.4/LICENSE"
+      ]
+    },
+    {
+      "name": "scipy",
+      "version": "1.18.1",
+      "license": "BSD-3-Clause",
+      "upstream": "https://scipy.org",
+      "directory": "packages/scipy-1.18.1",
+      "files": [
+        "packages/scipy-1.18.1/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "license": "MIT",
+      "upstream": "https://github.com/pypa/setuptools",
+      "directory": "packages/setuptools-84.2.1",
+      "files": [
+        "packages/setuptools-84.2.1/LICENSE"
+      ]
+    },
+    {
+      "name": "shapely",
+      "version": "2.2.0",
+      "license": "BSD-3-Clause",
+      "upstream": "https://github.com/shapely/shapely",
+      "directory": "packages/shapely-2.2.0",
+      "files": [
+        "packages/shapely-2.2.0/LICENSE.txt",
+        "packages/shapely-2.2.0/LICENSE_GEOS",
+        "packages/shapely-2.2.0/LICENSE_win32"
+      ]
+    },
+    {
+      "name": "shiboken6",
+      "version": "6.12.1",
+      "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+      "upstream": "https://pyside.org",
+      "directory": "packages/shiboken6-6.12.1",
+      "files": [
+        "packages/shiboken6-6.12.1/GPL-2.0-only.txt",
+        "packages/shiboken6-6.12.1/GPL-3.0-only.txt",
+        "packages/shiboken6-6.12.1/LGPL-3.0-only.txt",
+        "packages/shiboken6-6.12.1/LicenseRef-Qt-Commercial.txt",
+        "packages/shiboken6-6.12.1/Qt-LICENSE-NOTICE.md"
+      ]
+    },
+    {
+      "name": "six",
+      "version": "1.17.0",
+      "license": "MIT",
+      "upstream": "https://github.com/benjaminp/six",
+      "directory": "packages/six-1.17.0",
+      "files": [
+        "packages/six-1.17.0/LICENSE"
+      ]
+    },
+    {
+      "name": "tinytag",
+      "version": "2.3.4",
+      "license": "MIT",
+      "upstream": "https://github.com/tinytag/tinytag",
+      "directory": "packages/tinytag-2.3.4",
+      "files": [
+        "packages/tinytag-2.3.4/LICENSE"
+      ]
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.2",
+      "license": "MPL-2.0 AND MIT",
+      "upstream": "https://github.com/tqdm/tqdm",
+      "directory": "packages/tqdm-4.70.2",
+      "files": [
+        "packages/tqdm-4.70.2/LICENCE"
+      ]
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "license": "MIT",
+      "upstream": "https://github.com/pydantic/typing-inspection",
+      "directory": "packages/typing-inspection-0.4.5",
+      "files": [
+        "packages/typing-inspection-0.4.5/LICENSE"
+      ]
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "license": "PSF-2.0",
+      "upstream": "https://github.com/python/typing_extensions",
+      "directory": "packages/typing_extensions-4.16.0",
+      "files": [
+        "packages/typing_extensions-4.16.0/LICENSE"
+      ]
+    },
+    {
+      "name": "uv",
+      "version": "0.14.0",
+      "license": "MIT OR Apache-2.0",
+      "upstream": "https://github.com/astral-sh/uv",
+      "directory": "packages/uv-0.14.0",
+      "files": [
+        "packages/uv-0.14.0/LICENSE-APACHE",
+        "packages/uv-0.14.0/LICENSE-MIT"
+      ]
+    },
+    {
+      "name": "wheel",
+      "version": "0.48.0",
+      "license": "MIT",
+      "upstream": "https://github.com/pypa/wheel",
+      "directory": "packages/wheel-0.48.0",
+      "files": [
+        "packages/wheel-0.48.0/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "zstandard",
+      "version": "0.26.0",
+      "license": "BSD-3-Clause",
+      "upstream": "https://github.com/indygreg/python-zstandard",
+      "directory": "packages/zstandard-0.26.0",
+      "files": [
+        "packages/zstandard-0.26.0/LICENSE"
+      ]
+    }
+  ],
+  "runtime_components": [
+    {
+      "name": "Python (CPython runtime bundled by PyInstaller)",
+      "version": "3.12.10",
+      "license": "PSF-2.0 (see license history in file)",
+      "upstream": "https://github.com/python/cpython",
+      "directory": "runtime",
+      "files": [
+        "runtime/Python-3.12.10-LICENSE.txt"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "name": "NSIS",
+      "version": "3.13",
+      "license": "zlib/libpng (main), bzip2, Common Public License 1.0 (LZMA) - see COPYING",
+      "upstream": "https://nsis.sourceforge.io/",
+      "directory": "tools",
+      "files": [
+        "tools/NSIS-3.13-COPYING.txt"
+      ]
+    }
+  ]
+}

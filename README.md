@@ -38,6 +38,10 @@
 |---|---|
 | `MusicAlignerSetup_0.3.0.exe` | Windows x64 安装包：创建桌面/开始菜单快捷方式，可选安装目录（默认当前用户的 `%LOCALAPPDATA%\Programs\MusicAligner`） |
 | `MusicAligner-0.3.0-windows-x64-portable.zip` | 免安装便携版，解压后运行 `MusicAligner.exe` |
+| `MusicAligner-0.3.0-third-party-licenses.zip` | 第三方许可证正文汇编：46 个发行包、Qt/PySide6 的 LGPL/GPL 全文、OCR 模型上游许可、CPython 运行时与 NSIS |
+| `THIRD_PARTY_NOTICES.md` | 第三方组件、模型、素材的来源与许可摘要 |
+| `LICENSE` / `PRIVACY.md` | 项目 MIT 许可 / 离线与隐私说明 |
+| `RELEASE_NOTES_v0.3.0.md` | 版本发布说明 |
 | `SHA256SUMS.txt` | 附件校验和 |
 
 安装后桌面/开始菜单快捷方式显示上传的粉蓝图标，主窗口标题为 `MusicAligner0.3.0`。
@@ -133,12 +137,14 @@ tests/                 35 项自动化测试 + 合成截图生成器
 scripts/verify_env.py  离线环境与三语 OCR 自检
 packaging/             PyInstaller spec、NSIS 安装脚本、版本资源
 docs/                  界面截图、开发与发布文档
+THIRD_PARTY_LICENSES/  第三方许可证正文汇编与机器可读清单
 ```
 
 ## 许可证与声明
 
 - 项目软件源代码采用 **MIT License**，Copyright (c) 2027 @miaoNNNNNNNN — 见 [LICENSE](LICENSE)。
 - 第三方依赖、OCR 模型来源与资源的许可/权属说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+- 第三方许可证正文汇编见 [THIRD_PARTY_LICENSES/README.md](THIRD_PARTY_LICENSES/README.md)：覆盖 `requirements.lock.txt` / `requirements.lock.all.txt` 的 46 个发行包、Qt/PySide6 的 LGPL-3.0 / GPL-2.0 / GPL-3.0 全文与商业许可参考、OCR 模型上游许可、CPython 3.12.10 运行时与 NSIS 3.13；对应 Release 附件 `MusicAligner-0.3.0-third-party-licenses.zip`。
 - 本地离线与隐私说明见 [PRIVACY.md](PRIVACY.md)；版本记录见 [CHANGELOG.md](CHANGELOG.md)。
 
 > `resources/examples/` 中的截图示例包含第三方音乐播放器界面与专辑封面，仅用于演示软件功能，其版权归原权利人所有，不在本项目的 MIT 许可范围内。公开发布前请确认你有权再分发这些示例，或替换为自制示例。
