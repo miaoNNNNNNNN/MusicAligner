@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "music-aligner"
+version = "0.3.0"
+description = "Local desktop tool: recognize playlist screenshots and renumber local music files"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "@miaoNNNNNNNN" }]
+dependencies = [
+    "PySide6>=6.12",
+    "Pillow>=13",
+    "numpy>=2.0",
+    "opencv-python>=5.0",
+    "onnxruntime>=1.20",
+    "rapidocr_onnxruntime>=1.4.4",
+    "rapidfuzz>=3.0",
+    "scipy>=1.14",
+    "tinytag>=2.0",
+    "pydantic>=2.0",
+    "PyYAML>=6.0",
+    "imagehash>=4.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-qt>=4.4", "pyinstaller>=6", "nuitka>=2", "zstandard>=0.23", "uv>=0.8"]
+build = ["pyinstaller>=6", "zstandard>=0.23"]
+
+[project.scripts]
+music-aligner = "music_aligner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src"]
+markers = ["slow: tests that load the real OCR models and take several seconds"]

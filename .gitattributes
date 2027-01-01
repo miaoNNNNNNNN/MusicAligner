@@ -1,0 +1,10 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.nsi text eol=crlf
+*.spec text eol=lf
+*.onnx binary
+*.jpg binary
+*.png binary
+*.ico binary

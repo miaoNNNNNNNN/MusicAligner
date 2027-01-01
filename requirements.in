@@ -1,0 +1,20 @@
+# Top-level dependencies for the music-aligner desktop application (Windows x64, Python 3.12)
+# Exact resolved versions are recorded in requirements.lock.txt.
+PySide6
+Pillow
+numpy
+opencv-python
+onnxruntime
+rapidocr_onnxruntime
+rapidfuzz
+scipy
+tinytag
+pydantic
+PyYAML
+imagehash
+pytest
+pytest-qt
+nuitka
+pyinstaller
+zstandard
+uv
